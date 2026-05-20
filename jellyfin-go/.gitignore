@@ -1,0 +1,6 @@
+bin/
+dev-data/
+coverage.out
+coverage.html
+*.db
+*.log
